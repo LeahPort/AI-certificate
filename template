@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Concierge Certificate of Achievement</title>
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- DM Sans Font -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bc-dark-blue: #052839;
+            --bc-primary-blue: #2E52FE;
+            --bc-taupe: #F9F6EF;
+            --bc-font: 'DM Sans', sans-serif;
+        }
+
+        body {
+            font-family: var(--bc-font);
+            background-color: #f0f4f8;
+            padding: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .certificate-container {
+            width: 100%;
+            max-width: 900px;
+            padding: 40px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            border: 12px solid var(--bc-dark-blue);
+            border-image: linear-gradient(135deg, var(--bc-dark-blue), var(--bc-primary-blue), var(--bc-dark-blue)) 1;
+            box-shadow: 
+                0 20px 25px -5px rgba(0,0,0,0.1),
+                0 10px 10px -5px rgba(0,0,0,0.04);
+            position: relative;
+            text-align: center;
+        }
+
+        .ribbon {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: var(--bc-primary-blue);
+            padding: 10px 20px;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            border-radius: 8px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .bc-text-dark {
+            color: var(--bc-dark-blue);
+        }
+
+        .bc-divider {
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--bc-dark-blue), transparent);
+        }
+
+        @media (max-width: 640px) {
+            .certificate-container {
+                padding: 20px;
+                border-width: 6px;
+            }
+            .ribbon {
+                font-size: 1.2rem;
+                padding: 8px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="certificate-container">
+
+        <!-- Logo -->
+        <div class="mb-8 pt-6">
+            <img src="https://www.buildconcierge.com/build-concierge.svg"
+                 alt="Build Concierge Logo"
+                 class="mx-auto h-16 w-auto"
+                 onerror="this.onerror=null; this.src='https://placehold.co/200x50/052839/ffffff?text=Build+Concierge';">
+        </div>
+
+        <!-- Ribbon -->
+        <div class="ribbon text-sm sm:text-lg">
+            Outstanding AI Business Achievement
+        </div>
+
+        <!-- Title -->
+        <h1 class="text-4xl sm:text-6xl font-extrabold bc-text-dark pt-12 mb-4 tracking-tight">
+            Certificate of Achievement
+        </h1>
+
+        <p class="text-xl sm:text-2xl font-medium text-gray-600 mt-6 mb-8">
+            Proudly Presented to
+        </p>
+
+        <!-- Recipient Name -->
+        <div class="py-4 border-b-2 border-dashed border-gray-400 w-3/4 mx-auto mb-10">
+            <h2 class="text-3xl sm:text-5xl font-bold uppercase bc-text-dark">
+                [Recipient Name]
+            </h2>
+        </div>
+
+        <!-- Description -->
+        <p class="text-lg sm:text-xl text-gray-800 max-w-2xl mx-auto mb-12 leading-relaxed">
+            For outstanding progress in building an AI driven business and demonstrating dedication, innovation, and commitment to excellence.
+        </p>
+
+        <div class="bc-divider w-1/3 mx-auto mb-12"></div>
+
+        <!-- Commendation -->
+        <p class="text-base sm:text-lg italic text-gray-600 max-w-2xl mx-auto mb-12">
+            This certificate recognises your hard work, forward thinking, and achievement in using AI to grow and improve your organisation.
+        </p>
+
+        <!-- Signature Section -->
+        <div class="flex justify-around items-end mt-16">
+
+            <div class="w-1/3">
+                <p class="text-lg font-medium bc-text-dark">[Insert Date]</p>
+                <div class="border-t border-gray-500 pt-2 text-sm text-gray-500">Date Awarded</div>
+            </div>
+
+            <div class="w-1/3">
+                <p class="text-2xl font-semibold bc-text-dark mb-2">[Signature Placeholder]</p>
+                <div class="border-t border-gray-500 pt-2 text-sm text-gray-500">
+                    Chief Executive Officer, Build Concierge
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
